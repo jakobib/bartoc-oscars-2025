@@ -1,0 +1,80 @@
+---
+title: BARTOC registry 
+subtitle: Terminology Infrastructure for EOSC: Enhanced Findability of Semantic Artefacts
+date: 2025-10-02
+authors:
+ - name: Jakob Voß
+---
+
+# Background
+
+- **VZG** service center for libraries and cultural heritage institutions
+- **BARTOC** catalogue of semantic artefacts, run by VZG
+- **NFDI** buildung research data infrastructure in Germany
+- **TS4NFDI** terminology services for NFDI
+
+# BARTOC History
+
+- ...
+- More than ... terminologies
+
+# BARTOC Architecture
+
+- Unification via JSKOS data format
+- Everything available as Open Data
+- Used as backend in several services at VZG and NFDI
+- <https://bartoc.org/registries>
+
+Add image here.
+
+---
+
+# BARTOC Development
+
+- Current funding by DFG till February 2028
+- New search engine (2025)
+- Support more terminology APIs and formats (2025/26)
+- Autoimport & Meta-Search (2026)
+- Quality reports and usage (2026/27)
+- ...
+
+# 
+
+- Semantic Artefact = Element of a Knowledge Organization System ...
+
+- Access via API
+
+- Integration with other terminology registries
+
+Findability of Semantic Artefact with
+registries and federative solutions from providers
+
+
+# Purpose of presentation
+
+- major obstacles for the discoverability of EOSC vocabularies
+- Focus on challenges (to be) addressed
+- Identification of major obstacles for the discoverability of EOSC vocabularies 
+
+# Technical Obstacles to get vocabularies
+
+- Machine-readability in general and RDF in particular
+- Stability of URIs (should be managed by publishers)
+- Conformance to standards (SKOS/OWL)
+- Lack or feasability of terminology API and/or data dumps
+   -
+   - (OntoPortal requires API key)
+
+# Other obstacles
+
+# TS4NFDI
+
+- Direct researchers to vocabularies relevant to *them* => grouping in lists and areas of interest
+- API Gateway
+- Metasearch
+- ...
+
+# Summary
+
+- There is no one-stop
+
