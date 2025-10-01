@@ -1,6 +1,6 @@
 ---
-title: BARTOC registry 
-subtitle: Terminology Infrastructure for EOSC: Enhanced Findability of Semantic Artefacts
+title: BARTOC terminology registry 
+subtitle: "Terminology Infrastructure for EOSC: Enhanced Findability of Semantic Artefacts"
 date: 2025-10-02
 authors:
  - name: Jakob Voß
@@ -8,73 +8,63 @@ authors:
 
 # Background
 
-- **VZG** service center for libraries and cultural heritage institutions
+- **VZG** public service center for libraries and cultural heritage institutions
 - **BARTOC** catalogue of semantic artefacts, run by VZG
 - **NFDI** buildung research data infrastructure in Germany
 - **TS4NFDI** terminology services for NFDI
+- **terminology** thesaurus, ontology, classification or similar semantic artefacts
 
 # BARTOC History
 
-- ...
-- More than ... terminologies
+- 2012 funded by Andreas Ledl in Basel as "Thesaurusportal"
+- 2013 extended to BARTOC, indexing with DDC and EuroVoc
+- 2018/19 BARTOC Skosmos & BARTOC Fast (both on hold)
+- 2020 Migration to VZG
+- 2025-2028 Funding by DFG
 
-# BARTOC Architecture
+# BARTOC Now
 
-- Unification via JSKOS data format
-- Everything available as Open Data
-- Used as backend in several services at VZG and NFDI
-- <https://bartoc.org/registries>
-
-Add image here.
-
----
+- Information about more then 3800 terminologies
+- Information about subjects, identifiers, publishers, APIs...
+- More then 130 other terminology registries
+- Review of terminology software
 
 # BARTOC Development
 
-- Current funding by DFG till February 2028
 - New search engine (2025)
 - Support more terminology APIs and formats (2025/26)
-- Autoimport & Meta-Search (2026)
-- Quality reports and usage (2026/27)
+- Custom collections of terminologies
+- Autoimport/sync & meta search (2026)
+- Quality reports & hosting (2026/27)
 - ...
+ 
+# BARTOC Architecture
 
-# 
+- Unification via JSKOS data format:\
+  SKOS in JSON-LD with extensions
+- Everything available as Open Data via APIs
+- Used as backend in several services at VZG and NFDI (e.g. Cocoda mapping application)
 
-- Semantic Artefact = Element of a Knowledge Organization System ...
+# Access to terminologies
 
-- Access via API
+- BARTOC knows about terminologies
+- BARTOC knows about terminology APIs\
+  (Skosmos, OntoPortal, SPARQL, JSKOS API...) 
+- BARTOC knows how to access terminology data
 
-- Integration with other terminology registries
+*Please reuse our knowledge!*
 
-Findability of Semantic Artefact with
-registries and federative solutions from providers
+# Some obstacles
 
+- Status and maturity of terminologies
+- Versioning of terminologies: planned!
+- Communities prefer to do their own:\
+  integration with other terminology registries
 
-# Purpose of presentation
+# Ideas & Suggestions
 
-- major obstacles for the discoverability of EOSC vocabularies
-- Focus on challenges (to be) addressed
-- Identification of major obstacles for the discoverability of EOSC vocabularies 
-
-# Technical Obstacles to get vocabularies
-
-- Machine-readability in general and RDF in particular
-- Stability of URIs (should be managed by publishers)
-- Conformance to standards (SKOS/OWL)
-- Lack or feasability of terminology API and/or data dumps
-   -
-   - (OntoPortal requires API key)
-
-# Other obstacles
-
-# TS4NFDI
-
-- Direct researchers to vocabularies relevant to *them* => grouping in lists and areas of interest
-- API Gateway
-- Metasearch
-- ...
-
-# Summary
-
-- There is no one-stop
+- Use data from BARTOC
+- Become BARTOC editor and contribute
+- List of EOSC vocabularies as subset of BARTOC and/or synced with BARTOC from EOSC terminology registry
+- BARTOC helps findability and reusability of terminologies -- but not their maintainance
 
