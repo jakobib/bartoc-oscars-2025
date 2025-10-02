@@ -2,6 +2,7 @@
 title: BARTOC terminology registry 
 subtitle: "Terminology Infrastructure for EOSC: Enhanced Findability of Semantic Artefacts"
 date: 2025-10-02
+doi: https://doi.org/10.5281/zenodo.17250608
 authors:
  - name: Jakob Voß
 ---
@@ -51,8 +52,7 @@ authors:
 - BARTOC knows about terminology APIs\
   (Skosmos, OntoPortal, SPARQL, JSKOS API...) 
 - BARTOC knows how to access terminology data
-
-*Please reuse our knowledge!*
+- *Please reuse our knowledge!*
 
 # Some obstacles
 
